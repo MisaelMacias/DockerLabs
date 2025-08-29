@@ -1,8 +1,5 @@
 # 🕵️ Writeup — *Pequeñas Mentirosas* (DockerLabs)
 
-> Procedimiento paso a paso según el laboratorio, con comandos explicados.
-
----
 
 ## 1) Escaneo de puertos
 
