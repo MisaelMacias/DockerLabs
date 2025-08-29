@@ -4,17 +4,16 @@
 
 ## 1) Escaneo de puertos con Nmap
 Comando del write-up base:
+**Comando**
 ```bash
-sudo nmap -p- -sCVS --min-rate=5000 -vvv -O -Pn -n 172.17.0.2
+nmap -sS -sV -sc -p- 172.17.0.2
 ```
-**Banderas:**
-- `-p-`: todos los puertos TCP (1–65535).
-- `-sCVS`: combinación usada en el base (**-sC** scripts NSE por defecto, **-sV** detección de versiones, **-sS** SYN scan).
-- `--min-rate=5000`: envía ≥5000 paquetes/seg para acelerar.
-- `-vvv`: verbosidad alta (salida detallada).
-- `-O`: fingerprint de sistema operativo.
-- `-Pn`: omite ping (trata host como up).
-- `-n`: sin resolución DNS.
+
+**Explicación**
+- `-sS`: SYN scan (rápido, semi-abierto).  
+- `-sV`: detección de versiones.  
+- `-sc`: ejecución de scripts por defecto (equivalente a `-sC`).  
+- `-p-`: todos los puertos TCP. 
 **Hallazgo:** puerto **80/tcp (HTTP)** abierto.
 
 ---
