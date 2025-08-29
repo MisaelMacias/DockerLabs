@@ -1,11 +1,6 @@
 # 🕵️ WhereIsMyWebShell (DockerLabs) — Writeup
 
 
----
-
-
-
----
 
 ## 1) Escaneo de puertos con Nmap
 Comando del write-up base:
