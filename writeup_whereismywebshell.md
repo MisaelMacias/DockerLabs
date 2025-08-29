@@ -1,6 +1,5 @@
 # 🕵️ WhereIsMyWebShell (DockerLabs) — Writeup
 
-> Procedimiento y comandos en el **mismo orden** que el write-up de referencia. Se explican banderas y se mantiene tu cambio de **wfuzz** (wordlist de dirbuster).
 
 ---
 
